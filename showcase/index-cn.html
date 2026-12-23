@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>胡贤燊 · 2027 Fall 计算机科学博士申请</title>
+<meta name="description" content="胡贤燊，湖南工商大学软件工程 2023 级本科生，2027 Fall 计算机科学博士申请。简历、个人陈述与证明材料。">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#FDF8F1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%2316161A'/%3E%3Ctext x='32' y='43' font-size='30' font-family='-apple-system,Segoe UI,sans-serif' font-weight='600' fill='%23F5F4F0' text-anchor='middle'%3E胡%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- 开场：数字涨满后上下裂开 -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-half loader-top"><span class="loader-num" id="loaderNum">0</span></div>
+  <div class="loader-half loader-bottom"></div>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor-bubble" id="cursorBubble" aria-hidden="true"><span>预览</span></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" data-scroll>胡贤燊</a>
+  <nav class="nav-links" aria-label="页面导航">
+    <a href="#about" data-scroll>我是谁</a>
+    <a href="#path" data-scroll>这几年</a>
+    <a href="#work" data-scroll>做过的事</a>
+    <a href="#materials" data-scroll>材料</a>
+    <a href="#sop" data-scroll>个人陈述</a>
+    <a href="#life" data-scroll>工作之外</a>
+    <a href="#contact" data-scroll>联系</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="kbd-btn" type="button" data-cmd aria-label="打开快速跳转">
+      <svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12.6 12.6 17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span>搜索材料</span><kbd>⌘K</kbd>
+    </button>
+    <button class="btn btn-ink btn-sm" type="button" data-open="cv-en">看 CV</button>
+  </div>
+  <i class="nav-progress" id="navProgress"></i>
+</header>
+
+<main id="top">
+
+<!-- ============ 首屏 ============ -->
+<section class="hero">
+  <div class="hero-glow" id="heroGlow" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+    <p class="eyebrow" data-rise="0">2027 Fall · 计算机科学博士申请</p>
+    <h1 class="hero-name" data-rise="1"><span>胡贤燊</span></h1>
+    <p class="hero-sub" data-rise="2">湖南工商大学 · 软件工程 · 2023 级本科生</p>
+
+    <p class="hero-lead" data-rise="3">
+      <img class="avatar" src="assets/img/photo.jpg" alt="胡贤燊证件照" width="44" height="44">
+      <span>老师您好，我是胡贤燊。这个页面把我这几年的材料放在了一起，点开就能看；往下是按时间排的几件事。</span>
+    </p>
+
+    <div class="hero-cta" data-rise="4">
+      <button class="btn btn-ink" type="button" data-open="cv-en">看简历 CV</button>
+      <button class="btn btn-ghost" type="button" data-open="sop-cn">读个人陈述</button>
+      <a class="btn btn-text" href="#materials" data-scroll>全部材料 <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M8 2.5v11M3.5 9 8 13.5 12.5 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+
+    <!-- 首屏材料入口：真实文档缩略图，点击从原位展开 -->
+    <div class="hero-docs" data-rise="5">
+      <button class="doc-card doc-card-lg" type="button" data-open="cv-en" aria-label="预览 CV（英文）">
+        <span class="doc-thumb"><img src="assets/thumbs/cv-en.jpg" alt="CV 第一页缩略图" loading="lazy"></span>
+        <span class="doc-meta"><b>简历 CV</b><i>中文 · 2 页</i></span>
+      </button>
+      <button class="doc-card doc-card-lg" type="button" data-open="sop-cn" aria-label="预览个人陈述">
+        <span class="doc-thumb"><img src="assets/thumbs/sop-cn.jpg" alt="个人陈述第一页缩略图" loading="lazy"></span>
+        <span class="doc-meta"><b>个人陈述</b><i>中文 · 2 页</i></span>
+      </button>
+      <button class="doc-card doc-card-lg" type="button" data-open="transcript-en" aria-label="预览成绩单">
+        <span class="doc-thumb"><img src="assets/thumbs/transcript-en.jpg" alt="英文成绩单第一页缩略图" loading="lazy"></span>
+        <span class="doc-meta"><b>成绩单</b><i>中 / 英 · 2 页</i></span>
+      </button>
+    </div>
+
+    <p class="scroll-cue" data-rise="6"><i></i>往下是我这几年的经过</p>
+  </div>
+</section>
+
+<!-- ============ 我是谁 · 便当格 ============ -->
+<section class="section bento" id="about">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-kicker">我是谁</p>
+      <h2 class="sec-title">几个数字</h2>
+    </header>
+
+    <div class="bento-grid">
+      <article class="tile tile-wide" data-reveal>
+        <div class="tile-num"><span class="count" data-to="4" data-dec="0">4</span><em>GB</em></div>
+        <h3>显存</h3>
+        <p>在一台 4GB 显存的笔记本上，把 35B 的混合专家模型跑了起来。权重压到 Q2_K_XL 之后仍有 27GB，装不进显存，专家层卸载到 CPU。</p>
+        <div class="mini mini-mem" aria-hidden="true">
+          <div class="mini-row"><span>显存</span><i class="bar bar-a" style="--w:12.5%"></i><b>4 GB</b></div>
+          <div class="mini-row"><span>内存</span><i class="bar bar-a" style="--w:100%"></i><b>32 GB</b></div>
+          <div class="mini-row"><span>权重</span><i class="bar bar-b" style="--w:84%"></i><b>27 GB</b></div>
+        </div>
+      </article>
+
+      <article class="tile" data-reveal>
+        <div class="tile-num"><span class="count" data-to="8.9" data-dec="1">8.9</span><em class="arrow">→</em><span class="count" data-to="7.2" data-dec="1">7.2</span></div>
+        <h3>GFLOPs</h3>
+        <p>换掉骨干之后计算量降了 19%，Precision 从 97.3 掉到 85.4。模型还找得到目标，但开始大量误报。</p>
+      </article>
+
+      <article class="tile" data-reveal>
+        <div class="tile-num"><span class="count" data-to="2500" data-dec="0" data-sep="1">2500</span><em>张</em></div>
+        <h3>标注</h3>
+        <p>团队一共标了四千多张图，我自己标了大约 2,500 张：人脸、车牌、位置信息、二维码四类。</p>
+      </article>
+
+      <article class="tile tile-tall" data-reveal>
+        <div class="tile-num"><span class="count" data-to="18" data-dec="0">18</span><em>万 token</em></div>
+        <h3>上下文</h3>
+        <p>靠把 KV cache 从 q8_0 压到 q4_0 换来的。跑通第一个模型、看到它真的在回话的那一刻，我在屏幕前坐了很久。</p>
+        <div class="mini mini-ctx" aria-hidden="true"><i></i></div>
+      </article>
+
+      <article class="tile" data-reveal>
+        <div class="tile-num"><span class="count" data-to="9" data-dec="0">9</span><em>/ 154</em></div>
+        <h3>专业排名</h3>
+        <p>GPA 3.38 / 4.0，平均分 85.71。六门核心课程满分：计算机组成原理、数据库原理、软件测试与质量保证、智能计算原理、大数据技术、Java 应用开发。</p>
+      </article>
+
+      <article class="tile" data-reveal>
+        <div class="tile-num"><span class="count" data-to="2026" data-dec="0" data-noroll="1">2026</span><em>.06</em></div>
+        <h3>论文</h3>
+        <p>《基于轻量化和特征融合的隐私信息识别》发表于《计算技术与自动化》45 卷 2 期，119–125 页。共同作者。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 怎么走到这里 · 时间线 ============ -->
+<section class="section timeline tint" id="path">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-kicker">时间线</p>
+      <h2 class="sec-title">大一到现在</h2>
+    </header>
+
+    <div class="tl" id="tl">
+      <div class="tl-line"><i id="tlFill"></i></div>
+
+      <div class="tl-item" data-reveal>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <span class="fx fx-ring" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="5"/><circle cx="24" cy="24" r="12"/><circle cx="24" cy="24" r="19"/></svg></span>
+          <time>2023 秋 · 大一</time>
+          <h3>自己去敲李超良老师的门，学生</h3>
+          <p>大一刚入学没多久，我就跑去请李老师做我的导师。刚开始他讲的我大半听不懂，只能回去自己查，查明白一点再带着新问题去问。就这么一来一回，慢慢能跟上话了。</p>
+        </div>
+      </div>
+
+      <div class="tl-item" data-reveal>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <span class="fx fx-net" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M11 35 24 15l13 20"/><circle cx="24" cy="15" r="4"/><circle cx="11" cy="35" r="4"/><circle cx="37" cy="35" r="4"/></svg></span>
+          <time>2024 · 大创</time>
+          <h3>低空经济资源共享小程序，核心成员</h3>
+          <p>国家级大创，我负责出思路、写微信小程序的全栈代码，还有最后上台演示。智能体第一版答得特别顺，就是会编，数据库里没有的场地它也能说得有模有样。后来我把它框死：只能查真实字段，先查出结果，再让模型把话说顺。</p>
+        </div>
+      </div>
+
+      <div class="tl-item" data-reveal>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <span class="fx fx-box" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="9" y="11" width="30" height="26" rx="4"/><line class="scan" x1="13" y1="18" x2="35" y2="18"/><rect x="19" y="22" width="10" height="8" rx="2"/></svg></span>
+          <time>2024 秋 · 大二</time>
+          <h3>进课题组做隐私识别，组员</h3>
+          <p>2025 年开始正式做实验，识别社交平台图片里的人脸、车牌这些隐私信息。机器是 RTX 3060，只有 6GB 显存，batch size 给到 8 就到头了，验证还得少跑几次，不然训练直接中断。</p>
+        </div>
+      </div>
+
+      <div class="tl-item" data-reveal>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <span class="fx fx-eeg" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M4 24h5l3-9 4 18 4-13 4 10 4-6h4l3-7 3 14 3-7h4"/></svg></span>
+          <time>2025 · 竞赛</time>
+          <h3>脑机与应急机器人，队长</h3>
+          <p>八通道脑电、500Hz 采样，控制小车走完 3×3 米的迷宫，看谁用时短。前两次我光顾着调参数，越调越乱；第三次索性停下来一段一段查，问题才找出来。最后拿了湖南省二等奖、国家三等奖。</p>
+        </div>
+      </div>
+
+      <div class="tl-item" data-reveal>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <span class="fx fx-doc" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="12" y="8" width="24" height="32" rx="4"/><line x1="18" y1="18" x2="30" y2="18"/><line x1="18" y1="25" x2="30" y2="25"/><line x1="18" y1="32" x2="25" y2="32"/><circle class="seal" cx="31" cy="33" r="5"/></svg></span>
+          <time>2026.06</time>
+          <h3>论文发表，共同作者</h3>
+          <p>《基于轻量化和特征融合的隐私信息识别》发在《计算技术与自动化》2026 年第 45 卷第 2 期。就是上面四组对照那项工作，折腾了两年多，总算有了个交代。</p>
+        </div>
+      </div>
+
+      <div class="tl-item" data-reveal>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <span class="fx fx-radar" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><circle cx="24" cy="24" r="9"/><g class="sweep"><line x1="24" y1="24" x2="24" y2="7"/></g></svg></span>
+          <time>2026.12 – 至今</time>
+          <h3>安全运营实习，实习生</h3>
+          <p>在中通信服·通服网安，跟团队一起在平台上看告警、查日志。告警一天到晚往外冒，真假混在一起，得结合 IP、威胁类型和原始日志一条条核对，急不得。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 做过的事 · 四组对照 ============ -->
+<section class="section ablation" id="work">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-kicker">做过的事 · 一</p>
+      <h2 class="sec-title">四组对照</h2>
+      <p class="sec-desc">按项目方案把 YOLOv8n 的骨干换成 GhostConv 后，计算量从 8.9 GFLOPs 降到 7.2，mAP 从 93.5 掉到 92.2，Precision 从 97.3 掉到 85.4。调了两周学习率、batch size 和数据增强，没有进展；追问改动依据，得到的回答是「经验上有效」。</p>
+    </header>
+
+    <div class="ab" data-reveal>
+      <div class="ab-head">
+        <div class="seg" role="tablist" aria-label="切换指标">
+          <span class="seg-pill" id="segPill"></span>
+          <button type="button" role="tab" aria-selected="true" data-metric="map">mAP</button>
+          <button type="button" role="tab" aria-selected="false" data-metric="prec">Precision</button>
+          <button type="button" role="tab" aria-selected="false" data-metric="flops">GFLOPs</button>
+        </div>
+        <p class="ab-unit" id="abUnit">单位：%</p>
+      </div>
+
+      <div class="ab-chart" id="abChart">
+        <div class="ab-col" data-k="base">
+          <div class="ab-val"><span class="roll">93.5</span></div>
+          <div class="ab-track"><i class="ab-bar"></i></div>
+          <div class="ab-label"><b>YOLOv8n</b><span>基线</span></div>
+        </div>
+        <div class="ab-col" data-k="ghost">
+          <div class="ab-val"><span class="roll">92.2</span></div>
+          <div class="ab-track"><i class="ab-bar"></i></div>
+          <div class="ab-label"><b>+ GhostConv</b><span>换骨干</span></div>
+        </div>
+        <div class="ab-col" data-k="ec2f">
+          <div class="ab-val"><span class="roll">93.4</span></div>
+          <div class="ab-track"><i class="ab-bar"></i></div>
+          <div class="ab-label"><b>+ EC2F</b><span>特征交互</span></div>
+        </div>
+        <div class="ab-col" data-k="asff">
+          <div class="ab-val"><span class="roll">95.5</span></div>
+          <div class="ab-track"><i class="ab-bar"></i></div>
+          <div class="ab-label"><b>+ ASFF</b><span>自适应融合</span></div>
+        </div>
+      </div>
+
+      <p class="ab-note">团队实验结果，数据见论文表 2；我是共同作者。</p>
+    </div>
+
+    <blockquote class="finding" id="finding">
+      <p>带来精度的不像是「变轻」，而是 GhostConv 之后被迫重建的那条特征通路：原有的特征组合方式被打断，EC2F 和 ASFF 把它接了回去。</p>
+      <cite>四组结果摆在一起之后的想法</cite>
+    </blockquote>
+
+    <p class="finding-tail" data-reveal>那两周我没做出能用的东西，但把现象拆到这一步，我知道该往哪找。</p>
+  </div>
+</section>
+
+<!-- ============ 做过的事 · 4GB 显存 ============ -->
+<section class="section llm tint" id="llm">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-kicker">做过的事 · 二</p>
+      <h2 class="sec-title">4GB 显存跑 35B</h2>
+      <p class="sec-desc">我对大模型一直很感兴趣。2026 年我在一台 4GB 显存的笔记本上部署开源大模型，跑了 Qwen 的 4B 和 35B 混合专家模型、gemma 的 26B 模型。</p>
+    </header>
+
+    <div class="llm-grid">
+      <div class="llm-spec" data-reveal>
+        <h3>机器与模型</h3>
+        <dl>
+          <div><dt>显卡</dt><dd>RTX 3050 Ti · 4 GB</dd></div>
+          <div><dt>内存</dt><dd>32 GB</dd></div>
+          <div><dt>35B 权重</dt><dd>Q2_K_XL 量化后仍有 27 GB</dd></div>
+        </dl>
+      </div>
+
+      <div class="llm-spec" data-reveal>
+        <h3>我调的三件事</h3>
+        <dl>
+          <div><dt>专家层</dt><dd>卸载到 CPU（<code>--n-cpu-moe 40</code>）</dd></div>
+          <div><dt>KV cache</dt><dd>q8_0 → q4_0</dd></div>
+          <div><dt>上下文</dt><dd>180,224 token</dd></div>
+        </dl>
+      </div>
+
+      <div class="llm-spec llm-tps" data-reveal>
+        <h3>记下的吞吐</h3>
+        <ul class="tps">
+          <li><span>Qwen 4B</span><i style="--w:100%"></i><b>42</b><em>tokens/s</em></li>
+          <li><span>gemma 26B</span><i style="--w:64%"></i><b>27</b><em>tokens/s</em></li>
+          <li><span>Qwen 35B MoE</span><i style="--w:46%"></i><b>15–24</b><em>tokens/s</em></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="llm-quote" data-reveal>模型都是现成的量化权重，我做的是在给定显存里把性价比调到最高。每次选量化位宽、选卸载比例我都没有依据，只能一次一次试，前前后后改了好几个日夜。</p>
+  </div>
+</section>
+
+<!-- ============ 材料 ============ -->
+<section class="section shelf" id="materials">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-kicker">材料</p>
+      <h2 class="sec-title">材料都在这里</h2>
+      <p class="sec-desc">点开就能翻页、放大；要原件的话，右上角可以下载 PDF。也可以按 <kbd>⌘K</kbd> 直接搜。</p>
+    </header>
+
+    <div class="shelf-group" data-reveal>
+      <h3 class="shelf-title">申请材料</h3>
+      <div class="shelf-grid">
+        <button class="doc-card" type="button" data-open="cv-en">
+          <span class="doc-thumb"><img src="assets/thumbs/cv-en.jpg" alt="简历英文缩略图" loading="lazy"></span>
+          <span class="doc-meta"><b>CV</b><i>English · 2 页</i></span>
+        </button>
+        <button class="doc-card" type="button" data-open="sop-cn">
+          <span class="doc-thumb"><img src="assets/thumbs/sop-cn.jpg" alt="个人陈述缩略图" loading="lazy"></span>
+          <span class="doc-meta"><b>个人陈述 SOP</b><i>中文 · 2 页</i></span>
+        </button>
+        <button class="doc-card" type="button" data-open="paper">
+          <span class="doc-thumb"><img src="assets/thumbs/paper.jpg" alt="论文首页缩略图" loading="lazy"></span>
+          <span class="doc-meta"><b>已发表论文</b><i>7 页 · 2026.06</i></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="shelf-group" data-reveal>
+      <h3 class="shelf-title">证明材料</h3>
+      <div class="shelf-grid">
+        <button class="doc-card" type="button" data-open="transcript-en">
+          <span class="doc-thumb"><img src="assets/thumbs/transcript-en.jpg" alt="英文成绩单缩略图" loading="lazy"></span>
+          <span class="doc-meta"><b>Transcript</b><i>English · 2 页</i></span>
+        </button>
+        <button class="doc-card" type="button" data-open="ranking">
+          <span class="doc-thumb"><img src="assets/thumbs/ranking.jpg" alt="成绩排名证明缩略图" loading="lazy"></span>
+          <span class="doc-meta"><b>成绩排名证明</b><i>中英对照 · 1 页</i></span>
+        </button>
+        <button class="doc-card" type="button" data-open="enroll-en">
+          <span class="doc-thumb"><img src="assets/thumbs/enroll-en.jpg" alt="在读证明英文缩略图" loading="lazy"></span>
+          <span class="doc-meta"><b>Schooling Certificate</b><i>English · 1 页</i></span>
+        </button>
+        <button class="doc-card" type="button" data-open="cet6">
+          <span class="doc-thumb"><img src="assets/thumbs/cet6.jpg" alt="CET-6 成绩证明缩略图" loading="lazy"></span>
+          <span class="doc-meta"><b>CET-6 成绩证明</b><i>427 分 · 1 页</i></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="shelf-group" data-reveal>
+      <h3 class="shelf-title">竞赛证书</h3>
+      <div class="shelf-grid">
+        <button class="doc-card" type="button" data-open="lanqiao-py">
+          <span class="doc-thumb"><img src="assets/pages/lanqiao-1.jpg" alt="蓝桥杯 Python 省三证书" loading="lazy"></span>
+          <span class="doc-meta"><b>蓝桥杯 · Python</b><i>湖南赛区三等奖 · 2024.04</i></span>
+        </button>
+        <button class="doc-card" type="button" data-open="lanqiao-cpp">
+          <span class="doc-thumb"><img src="assets/pages/lanqiao-2.jpg" alt="蓝桥杯 C/C++ 省二证书" loading="lazy"></span>
+          <span class="doc-meta"><b>蓝桥杯 · C/C++</b><i>省级二等奖</i></span>
+        </button>
+        <button class="doc-card" type="button" data-open="lanqiao-java">
+          <span class="doc-thumb"><img src="assets/pages/lanqiao-3.jpg" alt="蓝桥杯 Java 省二证书" loading="lazy"></span>
+          <span class="doc-meta"><b>蓝桥杯 · Java</b><i>省级二等奖</i></span>
+        </button>
+        <button class="doc-card is-wide" type="button" data-open="craic">
+          <span class="doc-thumb"><img src="assets/thumbs/craic.jpg" alt="中国机器人及人工智能大赛获奖证书缩略图" loading="lazy"></span>
+          <span class="doc-meta"><b>机器人及人工智能大赛</b><i>国赛三等奖 · 1 页</i></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="shelf-group" data-reveal>
+      <h3 class="shelf-title">代码</h3>
+      <div class="shelf-grid shelf-links">
+        <a class="link-card" href="https://doi.org/10.16339/j.cnki.jsjsyzdh.202602019" target="_blank" rel="noopener">
+          <span class="link-ico">DOI</span>
+          <span class="link-meta"><b>论文官方链接</b><i>10.16339/j.cnki.jsjsyzdh.202602019</i></span>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="link-card" href="https://github.com/phenomenoy" target="_blank" rel="noopener">
+          <span class="link-ico">GH</span>
+          <span class="link-meta"><b>github.com/phenomenoy</b><i>个人主页</i></span>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="link-card" href="https://github.com/phenomenoy/lightweight-privacy-detection" target="_blank" rel="noopener">
+          <span class="link-ico">01</span>
+          <span class="link-meta"><b>lightweight-privacy-detection</b><i>隐私信息识别 · 轻量化与特征融合</i></span>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="link-card" href="https://github.com/phenomenoy/lightweight-yolo-edge-review" target="_blank" rel="noopener">
+          <span class="link-ico">02</span>
+          <span class="link-meta"><b>lightweight-yolo-edge-review</b><i>边缘端轻量化 YOLO 复现与对比</i></span>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 个人陈述全文 ============ -->
+<section class="section reading" id="sop">
+  <div class="wrap reading-wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-kicker">个人陈述 · 全文</p>
+      <h2 class="sec-title">个人陈述全文</h2>
+      <p class="sec-desc">2,216 字，Word 实测 2 页。右边目录会跟着读到的地方走。</p>
+    </header>
+
+    <div class="reading-body">
+      <article class="sop" id="sopArticle">
+        <section class="sop-sec" id="s1" data-toc="起点">
+          <span class="sop-tag">起点</span>
+          <p>我是胡贤燊，湖南工商大学软件工程专业 2023 级本科生，预计 2027 年 6 月毕业。大一刚入学，我学习劲头很足，主动去联系李超良老师，请他指导我的学业。之后我经常带着问题去找他，听不懂的地方就回去查资料，查完再回来跟他讨论，讨论完又冒出新问题。就这样在他那里学习、接受指导，前后两年多。时间长了，我发现自己的性格挺适合读博：碰到不懂的就想问清楚，问出问题之后，能坐下来专心把它解决掉。下面是我大学期间的几段经历。</p>
+        </section>
+        <section class="sop-sec" id="s2" data-toc="检测项目">
+          <span class="sop-tag">检测项目</span>
+          <p>先说论文这件事。社交平台图片里的人脸、车牌、位置信息、二维码不处理就传上去，容易泄露个人信息；我们组做的就是让模型自动把这四类隐私信息找出来，方便后续打码。难的是模型得又轻又准：太重跑不动，太轻又漏检、误报。数据集是团队一起标的四千多张图，我自己标了大约 2,500 张；实验机器是 RTX 3060，显存只有 6GB，batch size 只能给到 8。论文的做法是先把 YOLOv8n 的骨干换成 GhostConv 降计算量，结果计算量从 8.9 GFLOPs 降到 7.2，Precision 却从 97.3 掉到 85.4，开始大量误报。我调了两周参数没什么进展，问为什么这样改，得到的回答是“经验上有效”。我不太甘心，把四组结果摆在一起反复比对：加 EC2F 后 Precision 回到 87.6，再加 ASFF 到 98.2、mAP 到 95.5，FLOPs 是 8.6。看下来，带来精度的不像是“变轻”本身，而是 GhostConv 打断的特征通路被 EC2F 和 ASFF 接了回去。这项工作 2026 年 6 月发表在《计算技术与自动化》上，我是共同作者。</p>
+        </section>
+        <section class="sop-sec" id="s3" data-toc="大模型">
+          <span class="sop-tag">大模型</span>
+          <p>大学期间，我对大模型也表现出了很强的兴趣。之前我用 LLaMA-Factory 微调过开源大模型（Qwen2.5-7B-Instruct），从准备数据集、注册数据到在 WebUI 里配训练参数，都是自己一步步摸出来的，这让我对模型训练这件事有了实际的手感。2026 年，我又在自己那台 4GB 显存的笔记本上部署开源大模型，跑了 Qwen 的 4B 和 35B 混合专家模型，还有 Gemma 的 26B。35B 的权重压到 Q2_K_XL 还有 27GB，装不进显存，我把专家层卸载到 CPU、KV cache 从 q8_0 压到 q4_0，上下文开到 18 万 token，才算跑起来；记下的吞吐是 4B 模型 42 tokens/s、26B 的 27、35B 的 15 到 24。折腾这个一开始就是想给自己的电脑找一个最合适的配置：本地跑不用按次付费，能省不少钱，参数又都能自己调，想研究哪个就改哪个。每次选参数都没有现成依据，只能一次一次试，前前后后改了好几个日夜。</p>
+        </section>
+        <section class="sop-sec" id="s4" data-toc="低空经济">
+          <span class="sop-tag">低空经济</span>
+          <p>除了上面这些，我还在几个不同的领域里做过事。2024 年参加国家级大学生创新创业训练计划时，我们选的方向是低空经济资源共享。当时的背景是，无人机、低空空域这类资源开始热起来，但想用的人找不到、有的又闲置着，信息对不上。我们的计划是先做一个能跑通的初代产品，把资源的发布、查询、预约这条链路做出来，微信小程序就是为这个方向落地的第一版。我是核心成员，负责出思路、写小程序的全栈代码，还有最后演示。难点在智能体：第一版答得很顺，却会编出数据库里根本没有的场地设施。我的想法是，它不能比数据知道得还多，于是把它限制在确实能查到的字段上，先做结构化查询，再让模型组织语言。中期检查时三个模块各做了一半、主流程跑不通，我砍掉已经铺开的页面，先把发布—查询—预约这条主链路打通。小程序和配套文档做完之后，这个项目被评为国家级大学生创新创业训练计划立项。</p>
+        </section>
+        <section class="sop-sec" id="s5" data-toc="脑机竞赛">
+          <span class="sop-tag">脑机竞赛</span>
+          <p>2025 年，我带队参加中国机器人与人工智能大赛的脑机与应急机器人赛项。采集端以 500Hz 采八通道脑电，分类后转成控制信号，小车在 3×3 米迷宫里跑位，按完成用时判分。难的地方有两层：一是信号弱，判决要累积多个注视周期，累积越久延迟越大；二是现场调试时几个人各盯一段，谁的环节出问题都说不清。前两次我把时间都花在调参上，都失败了。第三次我先停下来，把大家叫到一起逐段排查，想清楚故障到底出在哪一段：注意力分散、分类识别错误、指令延迟，还是转向参数不合适——这几种情况在场上看起来一模一样，解法却完全不同。最后拿到省赛二等奖、国赛三等奖。</p>
+        </section>
+        <section class="sop-sec" id="s6" data-toc="安全运营">
+          <span class="sop-tag">安全运营</span>
+          <p>2026 年 12 月起，我在中通信服·通服网安做安全运营实习，跟团队一起在平台上处理告警和日志。告警量大、真假混杂，扫描、重复上报和真实攻击混在一起。我们先按严重、高危、中危、低危分级，再结合源和目的 IP、威胁类型、攻击结果、原始日志交叉核对，把真实攻击、扫描噪声和重复告警分开。判错的代价是漏掉真实攻击，所以宁可多核对一遍原始日志。</p>
+        </section>
+        <section class="sop-sec" id="s7" data-toc="一点总结">
+          <span class="sop-tag">一点总结</span>
+          <p>这几段经历让我慢慢确认，自己适合做研究。碰到异常结果，我习惯拆开看，拆到能说清为什么为止；碰到没把握的事，我更愿意自己动手试一遍，而不是听个大概。换到不同的领域，方法其实差不多：先找到核心困难在哪，再把手上的条件和资源用足，和队友一起把它解决掉。</p>
+        </section>
+        <section class="sop-sec" id="s8" data-toc="申请意向">
+          <span class="sop-tag">申请意向</span>
+          <p>我申请贵校计算机科学博士项目。贵校在模型压缩与高效推理上的工作，让我想把前面那个问题接着往下做：按层统计量分组压缩，看精度损失是不是集中在特定层或结构上，并找到能提前判断哪些层不能动的依据。博士阶段我想把这件事从手工消融做成可测的方法，先在小模型上验证定位是否成立，再迁移到大模型的剪枝与量化上。</p>
+        </section>
+      </article>
+
+      <aside class="toc" aria-label="个人陈述目录">
+        <div class="toc-inner">
+          <p class="toc-head">目录</p>
+          <ol id="tocList"></ol>
+          <div class="toc-progress">
+            <svg viewBox="0 0 44 44" width="44" height="44" aria-hidden="true">
+              <circle cx="22" cy="22" r="18" class="toc-ring-bg"/>
+              <circle cx="22" cy="22" r="18" class="toc-ring" id="tocRing"/>
+            </svg>
+            <span id="tocPct">0%</span>
+          </div>
+          <button class="btn btn-ghost btn-sm" type="button" data-open="sop-cn">看 PDF 原件</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 工作之外 ============ -->
+<section class="section life" id="life">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-kicker">工作之外</p>
+      <h2 class="sec-title">健身、乒乓球和羽毛球</h2>
+      <p class="sec-desc">空闲的时候，一般做这三件事。</p>
+    </header>
+
+    <div class="life-grid">
+      <article class="life-card" data-reveal>
+        <span class="life-ico" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M7 24h34"/><rect x="13" y="13" width="5" height="22" rx="2.5"/><rect x="30" y="13" width="5" height="22" rx="2.5"/><rect x="7" y="18" width="4" height="12" rx="2"/><rect x="37" y="18" width="4" height="12" rx="2"/></svg>
+        </span>
+        <h3>健身</h3>
+        <p>力量训练，自己排计划、记重量。高位下拉最高拉到 140kg，卧推 80kg。数字不是天天涨，涨的那天会多练两组，算是给自己庆祝。</p>
+      </article>
+
+      <article class="life-card" data-reveal>
+        <span class="life-ico" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><g transform="rotate(-28 22 22)"><circle cx="21" cy="18" r="11.5"/><path d="M17.6 29.4h6.8l1.4 11.4a2.2 2.2 0 0 1-2.2 2.5h-5.2a2.2 2.2 0 0 1-2.2-2.5z" fill="currentColor" stroke="none"/></g><circle cx="39" cy="10" r="3.4"/></svg>
+        </span>
+        <h3>乒乓球</h3>
+        <p>本科时打得最多。经常跟老师和同学们 PK，输了就复盘发球和落点，赢了也不好意思太得意，毕竟下次还要一起打。</p>
+      </article>
+
+      <article class="life-card" data-reveal>
+        <span class="life-ico" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><g transform="rotate(16 24 24)"><path d="M16 25 9 8M21.5 25 18.5 6M26.5 25l3-19M32 25l7-17"/><path d="M13 21h22"/><path d="M15 25h18c0 5.5-3.5 9.5-9 12.5-5.5-3-9-7-9-12.5z"/></g></svg>
+        </span>
+        <h3>羽毛球</h3>
+        <p>跑动多，打完一身汗。跟乒乓球不一样，羽毛球拼的是脚步，累是真累，解压也是真解压。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 联系 ============ -->
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-kicker">联系</p>
+      <h2 class="sec-title">需要什么材料，跟我说一声</h2>
+      <p class="sec-desc">成绩单原件、推荐信或者其他补充材料，发一封邮件就行，我当天回。</p>
+    </header>
+
+    <div class="contact-card" data-reveal>
+      <img class="avatar avatar-lg" src="assets/img/photo.jpg" alt="胡贤燊证件照" width="72" height="72">
+      <div class="contact-main">
+        <p class="contact-name">胡贤燊 <span>湖南工商大学 · 软件工程 2023 级</span></p>
+        <ul class="contact-list">
+          <li>
+            <a href="mailto:hxs0096@gmail.com">hxs0096@gmail.com</a>
+            <button class="copy" type="button" data-copy="hxs0096@gmail.com">复制</button>
+          </li>
+          <li><a href="tel:+8619330265779">+86 193 3026 5779</a></li>
+          <li><a href="https://github.com/phenomenoy" target="_blank" rel="noopener">github.com/phenomenoy ↗</a></li>
+        </ul>
+      </div>
+      <a class="btn btn-ink" href="mailto:hxs0096@gmail.com?subject=%E6%9D%A5%E8%87%AA%E8%83%A1%E8%B4%A4%E7%87%8A%E7%9A%84%E7%94%B3%E8%AF%B7%E6%9D%90%E6%96%99%E9%A1%B5">写一封邮件</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer" id="footer">
+  <div class="wrap footer-inner">
+    <p class="footer-big">胡贤燊</p>
+    <div class="footer-cols">
+      <div>
+        <p class="footer-label">申请</p>
+        <p>2027 Fall · 计算机科学博士<br>方向：高效深度学习 / 模型压缩与量化 / LLM 高效推理与部署 / 数据与标注效率</p>
+      </div>
+      <div>
+        <p class="footer-label">材料</p>
+        <p><a href="#materials" data-scroll>简历 · 个人陈述 · 成绩单 · 证明材料</a></p>
+        <p><a href="https://github.com/phenomenoy" target="_blank" rel="noopener">github.com/phenomenoy ↗</a></p>
+      </div>
+      <div>
+        <p class="footer-label">联系</p>
+        <p><a href="mailto:hxs0096@gmail.com">hxs0096@gmail.com</a></p>
+        <p><a href="tel:+8619330265779">+86 193 3026 5779</a></p>
+      </div>
+    </div>
+    <p class="footer-fine">最后更新 2026.12.21 · 本页仅供申请使用</p>
+  </div>
+</footer>
+
+<!-- ============ 文档预览器 ============ -->
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="文档预览" hidden>
+  <div class="viewer-bar">
+    <button class="v-btn v-back" type="button" id="vBack">← 返回材料</button>
+    <div class="viewer-title">
+      <b id="vTitle">简历 CV</b>
+      <span id="vMeta">中文 · 2 页</span>
+    </div>
+    <div class="viewer-tools">
+      <div class="v-pages" id="vPages">
+        <button type="button" id="vPrev" aria-label="上一页">‹</button>
+        <span id="vPageNow">1</span><i>/</i><span id="vPageAll">2</span>
+        <button type="button" id="vNext" aria-label="下一页">›</button>
+      </div>
+      <div class="v-zoom">
+        <button type="button" id="vZoomOut" aria-label="缩小">−</button>
+        <span id="vZoomVal">100%</span>
+        <button type="button" id="vZoomIn" aria-label="放大">+</button>
+      </div>
+      <a class="v-btn" id="vDownload" href="#" download>下载 PDF</a>
+      <a class="v-btn v-btn-ghost" id="vOpenNew" href="#" target="_blank" rel="noopener">新标签页</a>
+      <button class="v-close" type="button" id="vClose" aria-label="关闭预览">✕</button>
+    </div>
+  </div>
+  <div class="viewer-scroll" id="vScroll">
+    <div class="viewer-pages" id="vPagesWrap"></div>
+  </div>
+  <p class="viewer-hint" id="vHint">← → 翻页 · 双击放大 · Esc 关闭</p>
+</div>
+
+<!-- ============ 命令面板 ============ -->
+<div class="cmd" id="cmd" role="dialog" aria-modal="true" aria-label="快速跳转" hidden>
+  <div class="cmd-backdrop" data-cmd-close></div>
+  <div class="cmd-panel" role="listbox">
+    <div class="cmd-input">
+      <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12.6 12.6 17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <input type="text" id="cmdInput" placeholder="搜材料，或者跳转…" autocomplete="off" spellcheck="false">
+      <kbd>Esc</kbd>
+    </div>
+    <ul class="cmd-list" id="cmdList"></ul>
+    <p class="cmd-foot"><span>↑↓ 选择</span><span>↵ 打开</span><span>Esc 关闭</span></p>
+  </div>
+</div>
+
+<script>
+window.DOCS = {
+  "cv-en": {title:"CV", meta:"English · 2 pages", file:"cv-en.pdf", pages:["cv-en-1.jpg","cv-en-2.jpg"], thumb:"cv-en.jpg"},
+  "sop-cn": {title:"个人陈述 SOP", meta:"中文 · 2 页", file:"sop-cn.pdf", pages:["sop-cn-1.jpg","sop-cn-2.jpg"], thumb:"sop-cn.jpg"},
+  "paper": {title:"已发表论文", meta:"《计算技术与自动化》45(2) · 7 页", file:"paper.pdf", pages:["paper-1.jpg","paper-2.jpg","paper-3.jpg","paper-4.jpg","paper-5.jpg","paper-6.jpg","paper-7.jpg"], thumb:"paper.jpg"},
+  "transcript-en": {title:"Transcript", meta:"English · 2 pages", file:"transcript-en.pdf", pages:["transcript-en-1.jpg","transcript-en-2.jpg"], thumb:"transcript-en.jpg"},
+  "ranking": {title:"成绩排名证明", meta:"中英对照 · 1 页", file:"ranking.pdf", pages:["ranking-1.jpg"], thumb:"ranking.jpg"},
+  "enroll-en": {title:"Schooling Certificate", meta:"English · 1 page", file:"enroll-en.pdf", pages:["enroll-en-1.jpg"], thumb:"enroll-en.jpg"},
+  "cet6": {title:"CET-6 成绩证明", meta:"427 分 · 1 页", file:"cet6.pdf", pages:["cet6-1.jpg"], thumb:"cet6.jpg"},
+  "lanqiao-py": {title:"蓝桥杯 · Python", meta:"湖南赛区三等奖 · 2024.04", file:"lanqiao.pdf", pages:["lanqiao-1.jpg"], thumb:"lanqiao.jpg"},
+  "lanqiao-cpp": {title:"蓝桥杯 · C/C++", meta:"省级二等奖", file:"lanqiao.pdf", pages:["lanqiao-2.jpg"], thumb:"lanqiao.jpg"},
+  "lanqiao-java": {title:"蓝桥杯 · Java", meta:"省级二等奖", file:"lanqiao.pdf", pages:["lanqiao-3.jpg"], thumb:"lanqiao.jpg"},
+  "craic": {title:"中国机器人及人工智能大赛", meta:"国赛三等奖 · 1 页", file:"craic.pdf", pages:["craic-1.jpg"], thumb:"craic.jpg"}
+};
+</script>
+<script src="assets/js/app.js"></script>
+<script>
+var lastOpen=null,lastY=0;
+document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){lastOpen=b;lastY=window.scrollY},true)});
+document.getElementById('vBack').addEventListener('click',function(){document.getElementById('vClose').click();setTimeout(function(){window.scrollTo({top:lastY,behavior:'smooth'});if(lastOpen){lastOpen.focus({preventScroll:true});lastOpen.style.outline='2px solid #b4552d';setTimeout(function(){lastOpen.style.outline=''},1600)}},80)});
+</script>
+<style>.ab-col:nth-child(2) .ab-bar{transition-delay:.08s}.ab-col:nth-child(3) .ab-bar{transition-delay:.16s}.ab-col:nth-child(4) .ab-bar{transition-delay:.24s}</style>
+<script>
+(function(){var btns=[].slice.call(document.querySelectorAll('.seg button'));if(!btns.length)return;var done=false;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!done){done=true;io.disconnect();
+[1,2,0].forEach(function(idx,i){setTimeout(function(){btns[idx].click()},1400*(i+1))})}})},{threshold:.4});
+var chart=document.getElementById('abChart');if(chart)io.observe(chart)})();
+</script>
+<button id="homeBtn" type="button" aria-label="返回首页" style="position:fixed;right:20px;bottom:24px;z-index:60;display:flex;align-items:center;gap:6px;padding:10px 16px;border:1px solid rgba(0,0,0,.08);border-radius:999px;background:rgba(255,252,247,.92);backdrop-filter:blur(10px);box-shadow:0 8px 24px rgba(60,40,20,.16);font-size:13.5px;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .35s ease,transform .35s ease">⌂ 返回首页</button>
+<script>
+(function(){var b=document.getElementById('homeBtn');
+function upd(){var show=window.scrollY>window.innerHeight*0.7;b.style.opacity=show?'1':'0';b.style.pointerEvents=show?'auto':'none';b.style.transform=show?'none':'translateY(8px)'}
+window.addEventListener('scroll',upd,{passive:true});upd();
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})})})();
+</script>
+</body>
+</html>

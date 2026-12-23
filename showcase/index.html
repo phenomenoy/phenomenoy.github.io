@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Xianshen Hu · PhD Application, Fall 2027</title>
+<meta name="description" content="Xianshen Hu, Software Engineering undergraduate (class of 2023) at Hunan University of Technology and Business, applying for a CS PhD for Fall 2027. CV, statement of purpose and supporting documents.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#FDF8F1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%2316161A'/%3E%3Ctext x='32' y='43' font-size='30' font-family='-apple-system,Segoe UI,sans-serif' font-weight='600' fill='%23F5F4F0' text-anchor='middle'%3EX%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- Loader: numbers fill, then split open -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-half loader-top"><span class="loader-num" id="loaderNum">0</span></div>
+  <div class="loader-half loader-bottom"></div>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor-bubble" id="cursorBubble" aria-hidden="true"><span>Preview</span></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" data-scroll>Xianshen Hu</a>
+  <nav class="nav-links" aria-label="Page navigation">
+    <a href="#about" data-scroll>About</a>
+    <a href="#path" data-scroll>Timeline</a>
+    <a href="#work" data-scroll>My work</a>
+    <a href="#materials" data-scroll>Documents</a>
+    <a href="#sop" data-scroll>Statement</a>
+    <a href="#life" data-scroll>Outside work</a>
+    <a href="#contact" data-scroll>Contact</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="kbd-btn" type="button" data-cmd aria-label="Open quick search">
+      <svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12.6 12.6 17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span>Search documents</span><kbd>⌘K</kbd>
+    </button>
+    <button class="btn btn-ink btn-sm" type="button" data-open="cv-en">View CV</button>
+  </div>
+  <i class="nav-progress" id="navProgress"></i>
+</header>
+
+<main id="top">
+
+<!-- ============ Hero ============ -->
+<section class="hero">
+  <div class="hero-glow" id="heroGlow" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+    <p class="eyebrow" data-rise="0">Fall 2027 · PhD in Computer Science</p>
+    <h1 class="hero-name" data-rise="1"><span>Xianshen Hu</span></h1>
+    <p class="hero-sub" data-rise="2">Hunan University of Technology and Business · Software Engineering · Class of 2023</p>
+
+    <p class="hero-lead" data-rise="3">
+      <img class="avatar" src="assets/img/photo.jpg" alt="Photo of Xianshen Hu" width="44" height="44">
+      <span>Hello, I'm Xianshen Hu. This page brings together my application materials from the past few years — click any of them to read. Further down is a short timeline of what I've been doing.</span>
+    </p>
+
+    <div class="hero-cta" data-rise="4">
+      <button class="btn btn-ink" type="button" data-open="cv-en">View my CV</button>
+      <button class="btn btn-ghost" type="button" data-open="sop-cn">Read my statement</button>
+      <a class="btn btn-text" href="#materials" data-scroll>All documents <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M8 2.5v11M3.5 9 8 13.5 12.5 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+
+    <!-- Hero document entries: real thumbnails, expand in place -->
+    <div class="hero-docs" data-rise="5">
+      <button class="doc-card doc-card-lg" type="button" data-open="cv-en" aria-label="Preview CV (English)">
+        <span class="doc-thumb"><img src="assets/thumbs/cv-en.jpg" alt="First page of my CV" loading="lazy"></span>
+        <span class="doc-meta"><b>CV</b><i>English · 2 pages</i></span>
+      </button>
+      <button class="doc-card doc-card-lg" type="button" data-open="sop-cn" aria-label="Preview statement of purpose">
+        <span class="doc-thumb"><img src="assets/thumbs/sop-cn.jpg" alt="First page of my statement of purpose" loading="lazy"></span>
+        <span class="doc-meta"><b>Statement of Purpose</b><i>Chinese · 2 pages</i></span>
+      </button>
+      <button class="doc-card doc-card-lg" type="button" data-open="transcript-en" aria-label="Preview transcript">
+        <span class="doc-thumb"><img src="assets/thumbs/transcript-en.jpg" alt="First page of my English transcript" loading="lazy"></span>
+        <span class="doc-meta"><b>Transcript</b><i>English · 2 pages</i></span>
+      </button>
+    </div>
+
+    <p class="scroll-cue" data-rise="6"><i></i>Scroll down for the last few years</p>
+  </div>
+</section>
+
+<!-- ============ About · bento grid ============ -->
+<section class="section bento" id="about">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-kicker">About me</p>
+      <h2 class="sec-title">A few numbers</h2>
+    </header>
+
+    <div class="bento-grid">
+      <article class="tile tile-wide" data-reveal>
+        <div class="tile-num"><span class="count" data-to="4" data-dec="0">4</span><em>GB</em></div>
+        <h3>VRAM</h3>
+        <p>I got a 35B mixture-of-experts model running on a laptop with 4GB of VRAM. Even quantized to Q2_K_XL the weights are 27GB, so the expert layers live on the CPU.</p>
+        <div class="mini mini-mem" aria-hidden="true">
+          <div class="mini-row"><span>VRAM</span><i class="bar bar-a" style="--w:12.5%"></i><b>4 GB</b></div>
+          <div class="mini-row"><span>RAM</span><i class="bar bar-a" style="--w:100%"></i><b>32 GB</b></div>
+          <div class="mini-row"><span>Weights</span><i class="bar bar-b" style="--w:84%"></i><b>27 GB</b></div>
+        </div>
+      </article>
+
+      <article class="tile" data-reveal>
+        <div class="tile-num"><span class="count" data-to="8.9" data-dec="1">8.9</span><em class="arrow">→</em><span class="count" data-to="7.2" data-dec="1">7.2</span></div>
+        <h3>GFLOPs</h3>
+        <p>Swapping the backbone cut compute by 19%, and Precision fell from 97.3 to 85.4. The model still found its targets — it just started reporting a lot of things that were not there.</p>
+      </article>
+
+      <article class="tile" data-reveal>
+        <div class="tile-num"><span class="count" data-to="2500" data-dec="0" data-sep="1">2500</span><em>images</em></div>
+        <h3>Annotations</h3>
+        <p>Our team annotated over 4,000 images; about 2,500 of them were mine — faces, license plates, location clues and QR codes.</p>
+      </article>
+
+      <article class="tile tile-tall" data-reveal>
+        <div class="tile-num"><span class="count" data-to="18" data-dec="0">18</span><em>0k tokens</em></div>
+        <h3>Context</h3>
+        <p>That came from squeezing the KV cache from q8_0 down to q4_0. The first time a model actually answered me on that laptop, I sat in front of the screen for a while.</p>
+        <div class="mini mini-ctx" aria-hidden="true"><i></i></div>
+      </article>
+
+      <article class="tile" data-reveal>
+        <div class="tile-num"><span class="count" data-to="9" data-dec="0">9</span><em>/ 154</em></div>
+        <h3>Class rank</h3>
+        <p>GPA 3.38 / 4.0, average score 85.71. Full marks in six core courses: Computer Organization, Database Principles, Software Testing and Quality Assurance, Principles of Intelligent Computing, Big Data Technology, and Java Application Development.</p>
+      </article>
+
+      <article class="tile" data-reveal>
+        <div class="tile-num"><span class="count" data-to="2026" data-dec="0" data-noroll="1">2026</span><em>.06</em></div>
+        <h3>Paper</h3>
+        <p>"Privacy Information Recognition Based on Lightweighting and Feature Fusion," Computing Technology and Automation, vol. 45, no. 2, pp. 119–125. Co-author.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ How I got here · timeline ============ -->
+<section class="section timeline tint" id="path">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-kicker">Timeline</p>
+      <h2 class="sec-title">From freshman year to now</h2>
+    </header>
+
+    <div class="tl" id="tl">
+      <div class="tl-line"><i id="tlFill"></i></div>
+
+      <div class="tl-item" data-reveal>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <span class="fx fx-ring" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="5"/><circle cx="24" cy="24" r="12"/><circle cx="24" cy="24" r="19"/></svg></span>
+          <time>Fall 2023 · Freshman year</time>
+          <h3>Knocking on Prof. Chaoliang Li's door, student</h3>
+          <p>Not long after I started university, I went and asked Prof. Li to be my advisor. At first I understood maybe half of what he said, so I would go away, look things up, and come back with new questions. Back and forth like that, I gradually started to keep up.</p>
+        </div>
+      </div>
+
+      <div class="tl-item" data-reveal>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <span class="fx fx-net" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M11 35 24 15l13 20"/><circle cx="24" cy="15" r="4"/><circle cx="11" cy="35" r="4"/><circle cx="37" cy="35" r="4"/></svg></span>
+          <time>2024 · Innovation project</time>
+          <h3>Low-altitude economy resource-sharing mini program, core member</h3>
+          <p>A national-level undergraduate innovation project. I came up with the idea, wrote the WeChat mini program end to end, and gave the final demo. The first version of the agent answered very smoothly — it just made things up, describing venues that were not in the database at all. I ended up fencing it in: it can only query real fields, get the result first, and then let the model phrase the answer.</p>
+        </div>
+      </div>
+
+      <div class="tl-item" data-reveal>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <span class="fx fx-box" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="9" y="11" width="30" height="26" rx="4"/><line class="scan" x1="13" y1="18" x2="35" y2="18"/><rect x="19" y="22" width="10" height="8" rx="2"/></svg></span>
+          <time>Fall 2024 · Sophomore year</time>
+          <h3>Joining the research group, member</h3>
+          <p>In 2025 I started running experiments properly, on recognizing private information — faces, license plates and the like — in social media images. Our machine was an RTX 3060 with 6GB of VRAM: batch size 8 was the ceiling, and we had to validate less often or training would simply die.</p>
+        </div>
+      </div>
+
+      <div class="tl-item" data-reveal>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <span class="fx fx-eeg" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M4 24h5l3-9 4 18 4-13 4 10 4-6h4l3-7 3 14 3-7h4"/></svg></span>
+          <time>2025 · Competition</time>
+          <h3>Brain–computer interface and emergency robot, team leader</h3>
+          <p>Eight EEG channels sampled at 500Hz, steering a small car through a 3×3 m maze against the clock. The first two times I just kept tuning parameters and made it worse; the third time I stopped and checked the pipeline segment by segment, and that is when we found the problem. We finished with a Hunan provincial second prize and a national third prize.</p>
+        </div>
+      </div>
+
+      <div class="tl-item" data-reveal>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <span class="fx fx-doc" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="12" y="8" width="24" height="32" rx="4"/><line x1="18" y1="18" x2="30" y2="18"/><line x1="18" y1="25" x2="30" y2="25"/><line x1="18" y1="32" x2="25" y2="32"/><circle class="seal" cx="31" cy="33" r="5"/></svg></span>
+          <time>2026.06</time>
+          <h3>Paper published, co-author</h3>
+          <p>"Privacy Information Recognition Based on Lightweighting and Feature Fusion" came out in Computing Technology and Automation, vol. 45, no. 2, 2026. It is the four-way comparison above — two years of work, finally written up.</p>
+        </div>
+      </div>
+
+      <div class="tl-item" data-reveal>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <span class="fx fx-radar" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><circle cx="24" cy="24" r="9"/><g class="sweep"><line x1="24" y1="24" x2="24" y2="7"/></g></svg></span>
+          <time>Dec 2026 – present</time>
+          <h3>Security operations internship, intern</h3>
+          <p>At China Comservice — Tongfu Wangan, working with the team on a platform for reviewing alerts and logs. Alerts pour in all day, real attacks mixed in with noise, and each one has to be checked against IPs, threat types and the raw logs. There is no rushing it.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ My work · four-way comparison ============ -->
+<section class="section ablation" id="work">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-kicker">My work · 1</p>
+      <h2 class="sec-title">Four models, side by side</h2>
+      <p class="sec-desc">Following the project plan, we replaced the YOLOv8n backbone with GhostConv. Compute dropped from 8.9 to 7.2 GFLOPs, mAP from 93.5 to 92.2, and Precision from 97.3 to 85.4. Two weeks of tuning the learning rate, batch size and augmentation got us nowhere. When I asked what the change was based on, the answer was: "it works in practice."</p>
+    </header>
+
+    <div class="ab" data-reveal>
+      <div class="ab-head">
+        <div class="seg" role="tablist" aria-label="Switch metric">
+          <span class="seg-pill" id="segPill"></span>
+          <button type="button" role="tab" aria-selected="true" data-metric="map">mAP</button>
+          <button type="button" role="tab" aria-selected="false" data-metric="prec">Precision</button>
+          <button type="button" role="tab" aria-selected="false" data-metric="flops">GFLOPs</button>
+        </div>
+        <p class="ab-unit" id="abUnit">Unit: %</p>
+      </div>
+
+      <div class="ab-chart" id="abChart">
+        <div class="ab-col" data-k="base">
+          <div class="ab-val"><span class="roll">93.5</span></div>
+          <div class="ab-track"><i class="ab-bar"></i></div>
+          <div class="ab-label"><b>YOLOv8n</b><span>baseline</span></div>
+        </div>
+        <div class="ab-col" data-k="ghost">
+          <div class="ab-val"><span class="roll">92.2</span></div>
+          <div class="ab-track"><i class="ab-bar"></i></div>
+          <div class="ab-label"><b>+ GhostConv</b><span>new backbone</span></div>
+        </div>
+        <div class="ab-col" data-k="ec2f">
+          <div class="ab-val"><span class="roll">93.4</span></div>
+          <div class="ab-track"><i class="ab-bar"></i></div>
+          <div class="ab-label"><b>+ EC2F</b><span>feature interaction</span></div>
+        </div>
+        <div class="ab-col" data-k="asff">
+          <div class="ab-val"><span class="roll">95.5</span></div>
+          <div class="ab-track"><i class="ab-bar"></i></div>
+          <div class="ab-label"><b>+ ASFF</b><span>adaptive fusion</span></div>
+        </div>
+      </div>
+
+      <p class="ab-note">Team results, from Table 2 of the paper. I am a co-author.</p>
+    </div>
+
+    <blockquote class="finding" id="finding">
+      <p>What brought the accuracy back was probably not "being lighter." GhostConv broke the way features were combined, and EC2F and ASFF reconnected that pathway.</p>
+      <cite>What I took from putting the four results side by side</cite>
+    </blockquote>
+
+    <p class="finding-tail" data-reveal>Those two weeks produced nothing usable. But once I had taken the problem apart this far, I knew where to look.</p>
+  </div>
+</section>
+
+<!-- ============ My work · 4GB VRAM ============ -->
+<section class="section llm tint" id="llm">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-kicker">My work · 2</p>
+      <h2 class="sec-title">Running a 35B model on 4GB of VRAM</h2>
+      <p class="sec-desc">I have been interested in large models for a while. This year I deployed open-source LLMs on my own laptop with 4GB of VRAM — Qwen 4B, a Qwen 35B mixture-of-experts model, and Gemma 26B.</p>
+    </header>
+
+    <div class="llm-grid">
+      <div class="llm-spec" data-reveal>
+        <h3>Machine and models</h3>
+        <dl>
+          <div><dt>GPU</dt><dd>RTX 3050 Ti · 4 GB</dd></div>
+          <div><dt>RAM</dt><dd>32 GB</dd></div>
+          <div><dt>35B weights</dt><dd>Still 27 GB after Q2_K_XL quantization</dd></div>
+        </dl>
+      </div>
+
+      <div class="llm-spec" data-reveal>
+        <h3>Three things I tuned</h3>
+        <dl>
+          <div><dt>Expert layers</dt><dd>Offloaded to CPU（<code>--n-cpu-moe 40</code>）</dd></div>
+          <div><dt>KV cache</dt><dd>q8_0 → q4_0</dd></div>
+          <div><dt>Context</dt><dd>180,224 token</dd></div>
+        </dl>
+      </div>
+
+      <div class="llm-spec llm-tps" data-reveal>
+        <h3>Throughput I recorded</h3>
+        <ul class="tps">
+          <li><span>Qwen 4B</span><i style="--w:100%"></i><b>42</b><em>tokens/s</em></li>
+          <li><span>gemma 26B</span><i style="--w:64%"></i><b>27</b><em>tokens/s</em></li>
+          <li><span>Qwen 35B MoE</span><i style="--w:46%"></i><b>15–24</b><em>tokens/s</em></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="llm-quote" data-reveal>The models were off-the-shelf quantized weights; my job was to get the most out of a fixed VRAM budget. Every choice — quantization width, offload ratio — had no ready-made answer, so I tried them one at a time, over several days and nights.</p>
+  </div>
+</section>
+
+<!-- ============ Documents ============ -->
+<section class="section shelf" id="materials">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-kicker">Documents</p>
+      <h2 class="sec-title">Everything is here</h2>
+      <p class="sec-desc">Click to flip through and zoom in. The PDF original can be downloaded from the top right, and <kbd>⌘K</kbd> searches everything.</p>
+    </header>
+
+    <div class="shelf-group" data-reveal>
+      <h3 class="shelf-title">Application materials</h3>
+      <div class="shelf-grid">
+        <button class="doc-card" type="button" data-open="cv-en">
+          <span class="doc-thumb"><img src="assets/thumbs/cv-en.jpg" alt="English CV thumbnail" loading="lazy"></span>
+          <span class="doc-meta"><b>CV</b><i>English · 2 pages</i></span>
+        </button>
+        <button class="doc-card" type="button" data-open="sop-cn">
+          <span class="doc-thumb"><img src="assets/thumbs/sop-cn.jpg" alt="Statement of purpose thumbnail" loading="lazy"></span>
+          <span class="doc-meta"><b>Statement of Purpose</b><i>Chinese · 2 pages</i></span>
+        </button>
+        <button class="doc-card" type="button" data-open="paper">
+          <span class="doc-thumb"><img src="assets/thumbs/paper.jpg" alt="First page of the paper" loading="lazy"></span>
+          <span class="doc-meta"><b>Published paper</b><i>7 pages · Jun 2026</i></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="shelf-group" data-reveal>
+      <h3 class="shelf-title">Certificates</h3>
+      <div class="shelf-grid">
+        <button class="doc-card" type="button" data-open="transcript-en">
+          <span class="doc-thumb"><img src="assets/thumbs/transcript-en.jpg" alt="English transcript thumbnail" loading="lazy"></span>
+          <span class="doc-meta"><b>Transcript</b><i>English · 2 pages</i></span>
+        </button>
+        <button class="doc-card" type="button" data-open="ranking">
+          <span class="doc-thumb"><img src="assets/thumbs/ranking.jpg" alt="Ranking certificate thumbnail" loading="lazy"></span>
+          <span class="doc-meta"><b>Ranking Certificate</b><i>Chinese / English · 1 page</i></span>
+        </button>
+        <button class="doc-card" type="button" data-open="enroll-en">
+          <span class="doc-thumb"><img src="assets/thumbs/enroll-en.jpg" alt="Schooling certificate thumbnail" loading="lazy"></span>
+          <span class="doc-meta"><b>Schooling Certificate</b><i>English · 1 page</i></span>
+        </button>
+        <button class="doc-card" type="button" data-open="cet6">
+          <span class="doc-thumb"><img src="assets/thumbs/cet6.jpg" alt="CET-6 score report thumbnail" loading="lazy"></span>
+          <span class="doc-meta"><b>CET-6 Score Report</b><i>427 · 1 page</i></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="shelf-group" data-reveal>
+      <h3 class="shelf-title">Competition certificates</h3>
+      <div class="shelf-grid">
+        <button class="doc-card" type="button" data-open="lanqiao-py">
+          <span class="doc-thumb"><img src="assets/pages/lanqiao-1.jpg" alt="Lanqiao Cup Python provincial third prize certificate" loading="lazy"></span>
+          <span class="doc-meta"><b>Lanqiao Cup · Python</b><i>Hunan Division, 3rd Prize · Apr 2024</i></span>
+        </button>
+        <button class="doc-card" type="button" data-open="lanqiao-cpp">
+          <span class="doc-thumb"><img src="assets/pages/lanqiao-2.jpg" alt="Lanqiao Cup C/C++ provincial second prize certificate" loading="lazy"></span>
+          <span class="doc-meta"><b>Lanqiao Cup · C/C++</b><i>Provincial 2nd Prize</i></span>
+        </button>
+        <button class="doc-card" type="button" data-open="lanqiao-java">
+          <span class="doc-thumb"><img src="assets/pages/lanqiao-3.jpg" alt="Lanqiao Cup Java provincial second prize certificate" loading="lazy"></span>
+          <span class="doc-meta"><b>Lanqiao Cup · Java</b><i>Provincial 2nd Prize</i></span>
+        </button>
+        <button class="doc-card is-wide" type="button" data-open="craic">
+          <span class="doc-thumb"><img src="assets/thumbs/craic.jpg" alt="China Robot and Artificial Intelligence Competition certificate" loading="lazy"></span>
+          <span class="doc-meta"><b>Robot and AI Competition</b><i>National 3rd Prize · 1 page</i></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="shelf-group" data-reveal>
+      <h3 class="shelf-title">Code</h3>
+      <div class="shelf-grid shelf-links">
+        <a class="link-card" href="https://doi.org/10.16339/j.cnki.jsjsyzdh.202602019" target="_blank" rel="noopener">
+          <span class="link-ico">DOI</span>
+          <span class="link-meta"><b>Paper (official DOI link)</b><i>10.16339/j.cnki.jsjsyzdh.202602019</i></span>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="link-card" href="https://github.com/phenomenoy" target="_blank" rel="noopener">
+          <span class="link-ico">GH</span>
+          <span class="link-meta"><b>github.com/phenomenoy</b><i>GitHub profile</i></span>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="link-card" href="https://github.com/phenomenoy/lightweight-privacy-detection" target="_blank" rel="noopener">
+          <span class="link-ico">01</span>
+          <span class="link-meta"><b>lightweight-privacy-detection</b><i>Privacy recognition · lightweighting and feature fusion</i></span>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="link-card" href="https://github.com/phenomenoy/lightweight-yolo-edge-review" target="_blank" rel="noopener">
+          <span class="link-ico">02</span>
+          <span class="link-meta"><b>lightweight-yolo-edge-review</b><i>Lightweight YOLO on the edge: reproduction and comparison</i></span>
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Statement of purpose, full text ============ -->
+<section class="section reading" id="sop">
+  <div class="wrap reading-wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-kicker">Statement of Purpose · Full text</p>
+      <h2 class="sec-title">Statement of Purpose</h2>
+      <p class="sec-desc">Translated from my Chinese statement (2 pages). The contents on the right follow where you are reading.</p>
+    </header>
+
+    <div class="reading-body">
+      <article class="sop" id="sopArticle">
+        <section class="sop-sec" id="s1" data-toc="Where I started">
+          <span class="sop-tag">Where I started</span>
+          <p>I am Xianshen Hu, a Software Engineering undergraduate (class of 2023) at Hunan University of Technology and Business, graduating in June 2027. I was keen to learn from the start: in my first year I went to Prof. Chaoliang Li and asked him to guide my studies. After that I kept showing up with questions — where I could not follow, I went away and read, then came back to discuss it, and the discussion always produced new questions. I studied under him like that for more than two years. Over time I realized my temperament suits a PhD: when I do not understand something I want it explained properly, and once a problem is in front of me I can sit down and work at it until it is solved. What follows are a few things I did during my undergraduate years.</p>
+        </section>
+        <section class="sop-sec" id="s2" data-toc="The detection project">
+          <span class="sop-tag">The detection project</span>
+          <p>First, the paper. Faces, license plates, location clues and QR codes in social media photos leak personal information if they are uploaded as they are; our group built a model that finds these four kinds of private information automatically so they can be masked. The hard part is that the model has to be both light and accurate: too heavy and it will not run, too light and it misses things and raises false alarms. The dataset was over 4,000 images annotated by our team, about 2,500 of them by me; our machine was an RTX 3060 with only 6GB of VRAM, so batch size stopped at 8. Following the paper's approach, we first replaced the YOLOv8n backbone with GhostConv to cut compute. Compute fell from 8.9 to 7.2 GFLOPs, but Precision dropped from 97.3 to 85.4 and false positives piled up. I tuned parameters for two weeks without much progress, and when I asked why the change was made, the answer was "it works in practice." I was not satisfied with that, so I put the four ablation results side by side and compared them again and again: adding EC2F brought Precision back to 87.6, and adding ASFF took it to 98.2 with mAP at 95.5 and FLOPs at 8.6. Looking at it that way, what restored accuracy was probably not "being lighter" itself, but EC2F and ASFF reconnecting the feature pathway that GhostConv had broken. This work was published in Computing Technology and Automation in June 2026; I am a co-author.</p>
+        </section>
+        <section class="sop-sec" id="s3" data-toc="Large models">
+          <span class="sop-tag">Large models</span>
+          <p>During university I also became very interested in large models. Earlier I fine-tuned an open-source LLM (Qwen2.5-7B-Instruct) with LLaMA-Factory — preparing the dataset, registering the data, configuring training in the WebUI, all worked out step by step on my own, which gave me a real feel for how training actually goes. In 2026 I went on to deploy open-source LLMs on my own laptop with 4GB of VRAM: Qwen 4B, a Qwen 35B mixture-of-experts model, and Gemma 26B. The 35B weights are still 27GB at Q2_K_XL and do not fit in VRAM, so I offloaded the expert layers to the CPU and squeezed the KV cache from q8_0 to q4_0, with context opened up to 180k tokens, before it would run. The throughput I recorded was 42 tokens/s for the 4B model, 27 for the 26B, and 15 to 24 for the 35B. Honestly, I started doing this to find the best configuration for my own machine: running locally means no per-use fees, which saves real money, and every parameter is mine to change, so whatever I want to study, I can adjust. There was never a ready-made answer for any setting; I could only try them one at a time, over several days and nights.</p>
+        </section>
+        <section class="sop-sec" id="s4" data-toc="Low-altitude economy">
+          <span class="sop-tag">Low-altitude economy</span>
+          <p>Besides all that, I have worked in a few different areas. In 2024, in the national Undergraduate Innovation and Entrepreneurship Training Program, our direction was low-altitude economy resource sharing. At the time, drones and low-altitude airspace were getting hot, but people who wanted these resources could not find them while others sat idle — the information simply did not match up. Our plan was to build a first working product: get the publish–search–book chain running, with a WeChat mini program as the first version for this direction. I was a core member, responsible for the idea, the full-stack code of the mini program, and the final demo. The hard part was the agent: the first version answered very smoothly, except it invented venues that did not exist in the database. My view was that it must not know more than the data does, so I restricted it to fields that can actually be queried — structured query first, then let the model phrase the answer. At the mid-term check, three modules were each half done and the main flow did not run, so I cut the pages we had already spread out and got the publish–search–book chain working first. After the mini program and its documentation were finished, the project was approved as a national-level Undergraduate Innovation and Entrepreneurship Training Program project.</p>
+        </section>
+        <section class="sop-sec" id="s5" data-toc="Brain–computer competition">
+          <span class="sop-tag">Brain–computer competition</span>
+          <p>In 2025 I led a team in the brain–computer interface and emergency robot event of the China Robot and Artificial Intelligence Competition. The acquisition side sampled eight EEG channels at 500Hz, classification turned that into control signals, and a small car ran a 3×3 m maze against the clock. It was hard on two levels: the signal is weak, so a decision has to accumulate several gaze cycles, and the longer you accumulate the larger the delay; and during on-site debugging everyone watched their own segment, so nobody could say whose part was failing. The first two times I spent all my time tuning parameters, and both failed. The third time I stopped, got everyone together, and checked segment by segment to work out where the fault actually was — wandering attention, classification errors, command delay, or unsuitable steering parameters. On the field these all look identical; the fixes are completely different. We finished with a provincial second prize and a national third prize.</p>
+        </section>
+        <section class="sop-sec" id="s6" data-toc="Security operations">
+          <span class="sop-tag">Security operations</span>
+          <p>Since December 2026 I have been interning in security operations at China Comservice — Tongfu Wangan, working with the team on a platform that handles alerts and logs. There are a lot of alerts and they are a mix of real and false — scans, duplicate reports and genuine attacks all jumbled together. We first grade them critical, high, medium and low, then cross-check source and destination IPs, threat type, attack outcome and the raw logs to separate real attacks from scanning noise and duplicates. The cost of getting it wrong is missing a real attack, so it is worth checking the raw log one more time.</p>
+        </section>
+        <section class="sop-sec" id="s7" data-toc="A short summary">
+          <span class="sop-tag">A short summary</span>
+          <p>These experiences have gradually convinced me that I am suited to research. When a result looks wrong, my habit is to take it apart until I can say why. When I am unsure about something, I would rather try it myself than hear a rough account of it. Moving between fields, the method stays much the same: find where the real difficulty is, make full use of the conditions and resources at hand, and solve it together with the team.</p>
+        </section>
+        <section class="sop-sec" id="s8" data-toc="Why a PhD">
+          <span class="sop-tag">Why a PhD</span>
+          <p>I am applying to your PhD program in Computer Science. Your work on model compression and efficient inference makes me want to take the question above further: group layers by their statistics for compression, test whether accuracy loss concentrates in particular layers or structures, and find a basis for judging in advance which layers must not be touched. During the PhD I want to turn this from manual ablation into a measurable method — first verify on small models whether the localization holds, then carry it over to pruning and quantization of large models.</p>
+        </section>
+      </article>
+
+      <aside class="toc" aria-label="Statement contents">
+        <div class="toc-inner">
+          <p class="toc-head">Contents</p>
+          <ol id="tocList"></ol>
+          <div class="toc-progress">
+            <svg viewBox="0 0 44 44" width="44" height="44" aria-hidden="true">
+              <circle cx="22" cy="22" r="18" class="toc-ring-bg"/>
+              <circle cx="22" cy="22" r="18" class="toc-ring" id="tocRing"/>
+            </svg>
+            <span id="tocPct">0%</span>
+          </div>
+          <button class="btn btn-ghost btn-sm" type="button" data-open="sop-cn">View the PDF original</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Outside work ============ -->
+<section class="section life" id="life">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-kicker">Outside work</p>
+      <h2 class="sec-title">Weights, table tennis and badminton</h2>
+      <p class="sec-desc">In my spare time, mostly these three.</p>
+    </header>
+
+    <div class="life-grid">
+      <article class="life-card" data-reveal>
+        <span class="life-ico" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M7 24h34"/><rect x="13" y="13" width="5" height="22" rx="2.5"/><rect x="30" y="13" width="5" height="22" rx="2.5"/><rect x="7" y="18" width="4" height="12" rx="2"/><rect x="37" y="18" width="4" height="12" rx="2"/></svg>
+        </span>
+        <h3>Weight training</h3>
+        <p>I plan my own training and keep track of the weights. Lat pulldown up to 140kg, bench press 80kg. The numbers do not go up every day; on the days they do, I add a couple of sets to celebrate.</p>
+      </article>
+
+      <article class="life-card" data-reveal>
+        <span class="life-ico" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><g transform="rotate(-28 22 22)"><circle cx="21" cy="18" r="11.5"/><path d="M17.6 29.4h6.8l1.4 11.4a2.2 2.2 0 0 1-2.2 2.5h-5.2a2.2 2.2 0 0 1-2.2-2.5z" fill="currentColor" stroke="none"/></g><circle cx="39" cy="10" r="3.4"/></svg>
+        </span>
+        <h3>Table tennis</h3>
+        <p>I played the most during my undergraduate years. I often play matches against teachers and classmates; when I lose I go over my serves and placements, and when I win I try not to get too pleased with myself — we still have to play again next time.</p>
+      </article>
+
+      <article class="life-card" data-reveal>
+        <span class="life-ico" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><g transform="rotate(16 24 24)"><path d="M16 25 9 8M21.5 25 18.5 6M26.5 25l3-19M32 25l7-17"/><path d="M13 21h22"/><path d="M15 25h18c0 5.5-3.5 9.5-9 12.5-5.5-3-9-7-9-12.5z"/></g></svg>
+        </span>
+        <h3>Badminton</h3>
+        <p>Lots of running, drenched by the end. Unlike table tennis, badminton is about footwork. It is genuinely tiring, and genuinely good for clearing my head.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Contact ============ -->
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-kicker">Contact</p>
+      <h2 class="sec-title">Need anything else? Just ask</h2>
+      <p class="sec-desc">Original transcripts, recommendation letters or anything else — send me an email and I will reply the same day.</p>
+    </header>
+
+    <div class="contact-card" data-reveal>
+      <img class="avatar avatar-lg" src="assets/img/photo.jpg" alt="Photo of Xianshen Hu" width="72" height="72">
+      <div class="contact-main">
+        <p class="contact-name">Xianshen Hu <span>Hunan University of Technology and Business · Software Engineering, class of 2023</span></p>
+        <ul class="contact-list">
+          <li>
+            <a href="mailto:hxs0096@gmail.com">hxs0096@gmail.com</a>
+            <button class="copy" type="button" data-copy="hxs0096@gmail.com">Copy</button>
+          </li>
+          <li><a href="tel:+8619330265779">+86 193 3026 5779</a></li>
+          <li><a href="https://github.com/phenomenoy" target="_blank" rel="noopener">github.com/phenomenoy ↗</a></li>
+        </ul>
+      </div>
+      <a class="btn btn-ink" href="mailto:hxs0096@gmail.com?subject=From%20Xianshen%20Hu%27s%20application%20page">Write me an email</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer" id="footer">
+  <div class="wrap footer-inner">
+    <p class="footer-big">Xianshen Hu</p>
+    <div class="footer-cols">
+      <div>
+        <p class="footer-label">Application</p>
+        <p>Fall 2027 · PhD in Computer Science<br>Interests: efficient deep learning / model compression and quantization / efficient LLM inference and deployment / data and annotation efficiency</p>
+      </div>
+      <div>
+        <p class="footer-label">Documents</p>
+        <p><a href="#materials" data-scroll>CV · Statement · Transcript · Certificates</a></p>
+        <p><a href="https://github.com/phenomenoy" target="_blank" rel="noopener">github.com/phenomenoy ↗</a></p>
+      </div>
+      <div>
+        <p class="footer-label">Contact</p>
+        <p><a href="mailto:hxs0096@gmail.com">hxs0096@gmail.com</a></p>
+        <p><a href="tel:+8619330265779">+86 193 3026 5779</a></p>
+      </div>
+    </div>
+    <p class="footer-fine">Last updated Dec 21, 2026 · For application use</p>
+  </div>
+</footer>
+
+<!-- ============ Document viewer ============ -->
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Document preview" hidden>
+  <div class="viewer-bar">
+    <button class="v-btn v-back" type="button" id="vBack">← Back to documents</button>
+    <div class="viewer-title">
+      <b id="vTitle">CV</b>
+      <span id="vMeta">English · 2 pages</span>
+    </div>
+    <div class="viewer-tools">
+      <div class="v-pages" id="vPages">
+        <button type="button" id="vPrev" aria-label="Previous page">‹</button>
+        <span id="vPageNow">1</span><i>/</i><span id="vPageAll">2</span>
+        <button type="button" id="vNext" aria-label="Next page">›</button>
+      </div>
+      <div class="v-zoom">
+        <button type="button" id="vZoomOut" aria-label="Zoom out">−</button>
+        <span id="vZoomVal">100%</span>
+        <button type="button" id="vZoomIn" aria-label="Zoom in">+</button>
+      </div>
+      <a class="v-btn" id="vDownload" href="#" download>Download PDF</a>
+      <a class="v-btn v-btn-ghost" id="vOpenNew" href="#" target="_blank" rel="noopener">New tab</a>
+      <button class="v-close" type="button" id="vClose" aria-label="Close preview">✕</button>
+    </div>
+  </div>
+  <div class="viewer-scroll" id="vScroll">
+    <div class="viewer-pages" id="vPagesWrap"></div>
+  </div>
+  <p class="viewer-hint" id="vHint">← → to flip pages · double-click to zoom · Esc to close</p>
+</div>
+
+<!-- ============ Command palette ============ -->
+<div class="cmd" id="cmd" role="dialog" aria-modal="true" aria-label="Quick search" hidden>
+  <div class="cmd-backdrop" data-cmd-close></div>
+  <div class="cmd-panel" role="listbox">
+    <div class="cmd-input">
+      <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12.6 12.6 17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <input type="text" id="cmdInput" placeholder="Search documents, or jump to…" autocomplete="off" spellcheck="false">
+      <kbd>Esc</kbd>
+    </div>
+    <ul class="cmd-list" id="cmdList"></ul>
+    <p class="cmd-foot"><span>↑↓ select</span><span>↵ open</span><span>Esc close</span></p>
+  </div>
+</div>
+
+<script>
+window.DOCS = {
+  "cv-en": {title:"CV", meta:"English · 2 pages", file:"cv-en.pdf", pages:["cv-en-1.jpg","cv-en-2.jpg"], thumb:"cv-en.jpg"},
+  "sop-cn": {title:"Statement of Purpose", meta:"Chinese · 2 pages", file:"sop-cn.pdf", pages:["sop-cn-1.jpg","sop-cn-2.jpg"], thumb:"sop-cn.jpg"},
+  "paper": {title:"Published paper", meta:"Computing Technology and Automation 45(2) · 7 pages", file:"paper.pdf", pages:["paper-1.jpg","paper-2.jpg","paper-3.jpg","paper-4.jpg","paper-5.jpg","paper-6.jpg","paper-7.jpg"], thumb:"paper.jpg"},
+  "transcript-en": {title:"Transcript", meta:"English · 2 pages", file:"transcript-en.pdf", pages:["transcript-en-1.jpg","transcript-en-2.jpg"], thumb:"transcript-en.jpg"},
+  "ranking": {title:"Ranking Certificate", meta:"Chinese / English · 1 page", file:"ranking.pdf", pages:["ranking-1.jpg"], thumb:"ranking.jpg"},
+  "enroll-en": {title:"Schooling Certificate", meta:"English · 1 page", file:"enroll-en.pdf", pages:["enroll-en-1.jpg"], thumb:"enroll-en.jpg"},
+  "cet6": {title:"CET-6 Score Report", meta:"427 · 1 page", file:"cet6.pdf", pages:["cet6-1.jpg"], thumb:"cet6.jpg"},
+  "lanqiao-py": {title:"Lanqiao Cup · Python", meta:"Hunan Division, 3rd Prize · Apr 2024", file:"lanqiao.pdf", pages:["lanqiao-1.jpg"], thumb:"lanqiao.jpg"},
+  "lanqiao-cpp": {title:"Lanqiao Cup · C/C++", meta:"Provincial 2nd Prize", file:"lanqiao.pdf", pages:["lanqiao-2.jpg"], thumb:"lanqiao.jpg"},
+  "lanqiao-java": {title:"Lanqiao Cup · Java", meta:"Provincial 2nd Prize", file:"lanqiao.pdf", pages:["lanqiao-3.jpg"], thumb:"lanqiao.jpg"},
+  "craic": {title:"China Robot and AI Competition", meta:"National 3rd Prize · 1 page", file:"craic.pdf", pages:["craic-1.jpg"], thumb:"craic.jpg"}
+};
+</script>
+<script src="assets/js/app.js"></script>
+<script>
+var lastOpen=null,lastY=0;
+document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){lastOpen=b;lastY=window.scrollY},true)});
+document.getElementById('vBack').addEventListener('click',function(){document.getElementById('vClose').click();setTimeout(function(){window.scrollTo({top:lastY,behavior:'smooth'});if(lastOpen){lastOpen.focus({preventScroll:true});lastOpen.style.outline='2px solid #b4552d';setTimeout(function(){lastOpen.style.outline=''},1600)}},80)});
+</script>
+<style>.ab-col:nth-child(2) .ab-bar{transition-delay:.08s}.ab-col:nth-child(3) .ab-bar{transition-delay:.16s}.ab-col:nth-child(4) .ab-bar{transition-delay:.24s}</style>
+<script>
+(function(){var btns=[].slice.call(document.querySelectorAll('.seg button'));if(!btns.length)return;var done=false;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!done){done=true;io.disconnect();
+[1,2,0].forEach(function(idx,i){setTimeout(function(){btns[idx].click()},1400*(i+1))})}})},{threshold:.4});
+var chart=document.getElementById('abChart');if(chart)io.observe(chart)})();
+</script>
+<button id="homeBtn" type="button" aria-label="Back to top" style="position:fixed;right:20px;bottom:24px;z-index:60;display:flex;align-items:center;gap:6px;padding:10px 16px;border:1px solid rgba(0,0,0,.08);border-radius:999px;background:rgba(255,252,247,.92);backdrop-filter:blur(10px);box-shadow:0 8px 24px rgba(60,40,20,.16);font-size:13.5px;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .35s ease,transform .35s ease">⌂ Back to top</button>
+<script>
+(function(){var b=document.getElementById('homeBtn');
+function upd(){var show=window.scrollY>window.innerHeight*0.7;b.style.opacity=show?'1':'0';b.style.pointerEvents=show?'auto':'none';b.style.transform=show?'none':'translateY(8px)'}
+window.addEventListener('scroll',upd,{passive:true});upd();
+b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})})})();
+</script>
+</body>
+</html>
