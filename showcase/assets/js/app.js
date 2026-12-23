@@ -495,6 +495,8 @@
     });
   });
   if (vClose) vClose.addEventListener('click', closeViewer);
+  var vBack = $('#vBack');
+  if (vBack) vBack.addEventListener('click', function () { closeViewer(); setTimeout(function(){ var m=document.querySelector('#materials'); if(m) m.scrollIntoView({behavior:'smooth'}); }, 60); });
   if (vPrev) vPrev.addEventListener('click', function () { gotoPage(currentPage() - 1); });
   if (vNext) vNext.addEventListener('click', function () { gotoPage(currentPage() + 1); });
   if (vZoomIn) vZoomIn.addEventListener('click', function () { setZoom(zoom + 0.25); });
@@ -515,29 +517,34 @@
   }
   function openDoc(key) { openViewer(key, null); }
 
+  var IS_EN = (document.documentElement.lang || '').toLowerCase().indexOf('en') === 0;
+  function T(cn, en) { return IS_EN ? en : cn; }
+  function dl(file) { return function () { var a = document.createElement('a'); a.href = 'assets/docs/' + file; a.download = file; document.body.appendChild(a); a.click(); a.remove(); }; }
+  function jump(sel) { return function () { jumpTo(sel); }; }
+  function doc(key) { return function () { openDoc(key); }; }
+
   var CMDS = [
-    { ico: 'CV', main: '简历 CV（中文）', sub: '2 页', run: function () { openDoc('cv-cn'); } },
-    { ico: 'CV', main: 'CV (English)', sub: '2 pages', run: function () { openDoc('cv-en'); } },
-    { ico: 'SOP', main: '个人陈述 SOP', sub: '2 页', run: function () { openDoc('sop-cn'); } },
-    { ico: 'PDF', main: '已发表论文', sub: '7 页', run: function () { openDoc('paper'); } },
-    { ico: 'PDF', main: '成绩单（中文）', sub: '2 页', run: function () { openDoc('transcript-cn'); } },
-    { ico: 'PDF', main: 'Transcript (English)', sub: '2 pages', run: function () { openDoc('transcript-en'); } },
-    { ico: 'PDF', main: '成绩排名证明', sub: '1 页', run: function () { openDoc('ranking'); } },
-    { ico: 'PDF', main: '在读证明（中文）', sub: '1 页', run: function () { openDoc('enroll-cn'); } },
-    { ico: 'PDF', main: 'Schooling Certificate', sub: '1 page', run: function () { openDoc('enroll-en'); } },
-    { ico: 'PDF', main: 'CET-6 成绩证明', sub: '1 页', run: function () { openDoc('cet6'); } },
-    { ico: '奖', main: '蓝桥杯获奖证书', sub: '3 项 · 3 页', run: function () { openDoc('lanqiao'); } },
-    { ico: '奖', main: '中国机器人及人工智能大赛', sub: '国赛三等奖', run: function () { openDoc('craic'); } },
-    { ico: '↓', main: '下载简历 PDF', sub: 'cv-cn.pdf', run: function () { var a = document.createElement('a'); a.href = 'assets/docs/cv-cn.pdf'; a.download = 'cv-cn.pdf'; document.body.appendChild(a); a.click(); a.remove(); } },
-    { ico: 'GH', main: 'GitHub · phenomenoy', sub: '外链', run: function () { window.open('https://github.com/phenomenoy', '_blank', 'noopener'); } },
-    { ico: '#', main: '跳到：我是谁', sub: '区块', run: function () { jumpTo('#about'); } },
-    { ico: '#', main: '跳到：这几年', sub: '区块', run: function () { jumpTo('#path'); } },
-    { ico: '#', main: '跳到：做过的事', sub: '区块', run: function () { jumpTo('#work'); } },
-    { ico: '#', main: '跳到：材料', sub: '区块', run: function () { jumpTo('#materials'); } },
-    { ico: '#', main: '跳到：个人陈述全文', sub: '区块', run: function () { jumpTo('#sop'); } },
-    { ico: '#', main: '跳到：工作之外', sub: '区块', run: function () { jumpTo('#life'); } },
-    { ico: '#', main: '跳到：联系', sub: '区块', run: function () { jumpTo('#contact'); } },
-    { ico: '@', main: '写邮件给胡贤燊', sub: 'hxs0096@gmail.com', run: function () { location.href = 'mailto:hxs0096@gmail.com'; } }
+    { ico: 'CV', main: T('简历 CV（英文）', 'CV (English)'), sub: T('2 页', '2 pages'), run: doc('cv-en') },
+    { ico: 'SOP', main: T('个人陈述 SOP', 'Statement of Purpose (Chinese)'), sub: T('2 页', '2 pages'), run: doc('sop-cn') },
+    { ico: 'PDF', main: T('已发表论文', 'Published paper'), sub: T('7 页', '7 pages'), run: doc('paper') },
+    { ico: 'PDF', main: T('成绩单（英文）', 'Transcript (English)'), sub: T('2 页', '2 pages'), run: doc('transcript-en') },
+    { ico: 'PDF', main: T('成绩排名证明', 'Ranking Certificate'), sub: T('1 页', '1 page'), run: doc('ranking') },
+    { ico: 'PDF', main: T('在读证明（英文）', 'Schooling Certificate'), sub: T('1 页', '1 page'), run: doc('enroll-en') },
+    { ico: 'PDF', main: T('CET-6 成绩证明', 'CET-6 Score Report'), sub: '427', run: doc('cet6') },
+    { ico: T('奖', 'A'), main: T('蓝桥杯 · Python 省三', 'Lanqiao Cup · Python, 3rd Prize'), sub: '2024.04', run: doc('lanqiao-py') },
+    { ico: T('奖', 'A'), main: T('蓝桥杯 · C/C++ 省二', 'Lanqiao Cup · C/C++, 2nd Prize'), sub: T('省级', 'Provincial'), run: doc('lanqiao-cpp') },
+    { ico: T('奖', 'A'), main: T('蓝桥杯 · Java 省二', 'Lanqiao Cup · Java, 2nd Prize'), sub: T('省级', 'Provincial'), run: doc('lanqiao-java') },
+    { ico: T('奖', 'A'), main: T('中国机器人及人工智能大赛', 'China Robot and AI Competition'), sub: T('国赛三等奖', 'National 3rd Prize'), run: doc('craic') },
+    { ico: '↓', main: T('下载 CV PDF', 'Download CV PDF'), sub: 'cv-en.pdf', run: dl('cv-en.pdf') },
+    { ico: 'GH', main: 'GitHub · phenomenoy', sub: T('外链', 'External'), run: function () { window.open('https://github.com/phenomenoy', '_blank', 'noopener'); } },
+    { ico: '#', main: T('跳到：我是谁', 'Go to: About'), sub: T('区块', 'Section'), run: jump('#about') },
+    { ico: '#', main: T('跳到：这几年', 'Go to: Timeline'), sub: T('区块', 'Section'), run: jump('#path') },
+    { ico: '#', main: T('跳到：做过的事', 'Go to: Work'), sub: T('区块', 'Section'), run: jump('#work') },
+    { ico: '#', main: T('跳到：材料', 'Go to: Materials'), sub: T('区块', 'Section'), run: jump('#materials') },
+    { ico: '#', main: T('跳到：个人陈述全文', 'Go to: Statement of Purpose'), sub: T('区块', 'Section'), run: jump('#sop') },
+    { ico: '#', main: T('跳到：工作之外', 'Go to: Outside work'), sub: T('区块', 'Section'), run: jump('#life') },
+    { ico: '#', main: T('跳到：联系', 'Go to: Contact'), sub: T('区块', 'Section'), run: jump('#contact') },
+    { ico: '@', main: T('写邮件给胡贤燊', 'Email Xianshen Hu'), sub: 'hxs0096@gmail.com', run: function () { location.href = 'mailto:hxs0096@gmail.com'; } }
   ];
 
   function esc(s) { return s.replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
@@ -555,7 +562,7 @@
     });
     cmdActive = 0;
     if (!cmdItems.length) {
-      cmdList.innerHTML = '<li class="cmd-empty">没有匹配的材料</li>';
+      cmdList.innerHTML = '<li class="cmd-empty">' + T('没有匹配的材料', 'No matching items') + '</li>';
       return;
     }
     cmdList.innerHTML = cmdItems.map(function (c, i) {
